@@ -1,0 +1,17 @@
+# Python rác
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook rác
+.ipynb_checkpoints
+
+# Quan trọng: Không push môi trường Conda
+PTDLBPT_env/
+env/
+venv/
+
+~$*.docx
+~$*.xlsx
+# Các file tạm của hệ điều hành
+.DS_Store
+Thumbs.db
